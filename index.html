@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python -Activities</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <style>
+        .output-image {
+            display: none;
+            margin-top: 20px;
+            width: 70%;
+            border: 2px solid #ccc;
+        }
+
+        #toggleBtn {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+    </style>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <div style="display: flex;font-size: 1.8rem;text-align: center;">
+     
+        <div style="width: 50%;text-align: center;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://github.com/WayToSucceed-Coding/student_pass_fail.git" target="_blank" class="button">👉🏽 Data set</a>
+    </p>
+        </div>
+        <div style="width: 50%;text-align: center;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://colab.research.google.com/drive/1McGFuuyNgcfGnKZ8zMchkjN-CNsjJXT4?usp=sharing" target="_blank" class="button">👉🏽 Open template</a>
+    </p>
+        </div>
+    </div>
+
+    
+   
+    <main style="width: 90%;">
+        <section id="activity1">
+            <h2>Activity:</h2>
+
+          
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                   Task 1: Load the Dataset
+                </b> 
+                <br>
+                <b>Step 1:</b> Import <b>files</b> from google.colab, then use the <b>upload()</b> function of files to upload the dataset.
+ <div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_26.png" alt=""></div>
+            </p>
+           
+            <p>
+                <b>Step 2:</b> Import the pandas library with the nickname pd. Import LogisticRegression from sklearn.linear_model, train_test_split from sklearn.model_selection, and accuracy_score and confusion_matrix from sklearn.metrics.
+                <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_27.png" alt=""></div>
+            </p>
+
+            <p>
+               <b>Step 3:</b>  Load the CSV file using the read_csv() function of the pandas library and store it in a DataFrame named df..
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_28.png" alt=""></div>
+            </p>
+
+
+            <p>
+                <b>Step 4:</b> Check the shape of the data using df.shape, find any missing values using df.isnull().sum(), and preview the first few rows using df.head().
+                <div style="justify-content: center; display: flex; "> <img width="30%" src="./images/Image_29.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 2: Explore the Data</b>
+            </p>
+            
+            <p>
+                <b>Step 1:</b> Use df['passed'].value_counts() to check how many students passed and how many failed.
+<div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_30.png" alt=""></div>
+            </p>
+
+
+            <p>
+                <b style="color: blueviolet;">Task 3: Separate Input and Output</b>
+              <br>Separate your data into:
+              <ul>
+                <li><b>X —</b> the two input features <b>(hours_studied, previous_score)</b>, stored using double brackets to return a DataFrame</li>
+<li><b>y —</b> the output <b>(passed)</b>, stored using single brackets</li>
+              </ul>
+                 <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_31.png" alt=""></div>
+            </p>
+          
+
+            <p>
+                <b style="color: blueviolet;">Task 4: Split the Data into Training and Testing Sets</b>
+                <br><b>Step 1:</b> Split the data into <b>80% training</b> and <b>20% testing</b> using <b>train_test_split()</b>. Use <b>test_size=0.2</b> and <b>random_state=42</b>. Store the results in <b>X_train</b>, <b>X_test</b>, <b>y_train</b>, <b>y_test</b>.
+<div style="justify-content: center; display: flex; "> <img width="75%" src="./images/Image_32.png" alt=""></div>
+            </p>
+            
+            
+            <p>
+                <b style="color: blueviolet;">Task 5: Scale the Features</b>
+                <br><b>Step 1:</b> Import <b>StandardScaler</b> from <b>sklearn.preprocessing</b>.
+<br><b>Step 2:</b> Create a <b>scaler</b> object using <b>StandardScaler()</b> and store it in a variable named <b>scaler</b>.
+<br><b>Step 3:</b> Use the <b>fit_transform()</b> method of the scaler on <b>X_train</b> to <b>learn how the training data should be adjusted and apply that adjustment</b>. Store the result in <b>X_train_scaled</b>.
+
+
+<br><b>Step 4:</b> Use the <b>transform()</b> method of the scaler on <b>X_test</b> to apply the same scaling to the test data. Store the result in <b>X_test_scaled</b>.
+                 <br><div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_33.png" alt=""></div>
+            </p>
+
+              <p>
+                <b style="color: blueviolet;">Task 6: Build and Train the Model</b><br>
+                <br><b>Step 1:</b> Create a <b>LogisticRegression</b> model object.
+                 <br><div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_34.png" alt=""></div>
+            </p>
+
+            <p>
+                <b>Step 2:</b> Train the model using the <b>fit()</b> method, passing in <b>X_train</b> and <b>y_train</b>.
+                <div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_35.png" alt=""></div>
+            </p>
+
+          
+
+            <p>
+              <b style="color: blueviolet;">Task 7: Make Predictions</b>
+<br><b>Step 1:</b> Use the predict() method on X_test to generate class predictions (0 or 1) and store them in y_pred.
+ <div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_36.png" alt=""></div>
+            </p>
+
+             <p>
+                <b style="color: blueviolet;">Task 8: Evaluate Model Performance</b>
+<br><b>Step 1:</b> Use <b>accuracy_score()</b> with <b>y_test</b> and <b>y_pred</b> to calculate and print the accuracy of the model.
+                <div style="justify-content: center; display: flex; "> <img width="55%" src="./images/Image_37.png" alt=""></div>
+            </p>
+
+            <p>
+                <b>Step 2:</b> Use <b>confusion_matrix()</b> with <b>y_test</b> and <b>y_pred</b> to calculate and print the confusion matrix.
+                <div style="justify-content: center; display: flex; "> <img width="65%" src="./images/Image_38.png" alt=""></div>
+            </p>
+
+
+            <p>
+               <b style="color: blueviolet;">Task 9: Make a Prediction for User Inputt</b>
+<br><b>Step 1:</b> Use the <b>input()</b> function to ask the user to enter their <b>hours studied</b> and <b>previous score</b>, and convert each to a <b>float</b> using <var>float()</var>.
+<br><b>Step 2:</b> Wrap both values in double brackets <b>[[hours, score]]</b> to create a 2D structure, since the model expects input in the same format as <b>X</b>.
+<br><b>Step 3:</b> Use the <b>transform()</b> method of the scaler to scale the input values.
+<br><b>Step 4:</b> Pass the values into the <b>predict()</b> method and print the result — if the output is <b>1</b> the student is predicted to pass, if it is <b>0</b> the student is predicted to fail.
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_39.png" alt=""></div>
+            </p>
+
+
+          
+            
+            <br><br>
+
+        </section>
+    </main>
+
+
+
+
+    <br>
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+    <br> <br>
+    <script>
+        //  const toggleBtn = document.getElementById('toggleBtn');
+        //     const outputImage = document.getElementById('outputImage');
+
+        //     toggleBtn.addEventListener('click', () => {
+        //         const isVisible = outputImage.style.display === 'block';
+        //         outputImage.style.display = isVisible ? 'none' : 'block';
+        //         toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        //     });
+
+
+        const toggleBtn = document.getElementById('toggleBtn');
+        const images = document.querySelectorAll('.output-image');
+
+        toggleBtn.addEventListener('click', () => {
+            const isVisible = images[0].style.display === 'block';
+
+            images.forEach(img => {
+                img.style.display = isVisible ? 'none' : 'block';
+            });
+
+            toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        });
+
+
+        document.getElementById('show-answer-btn1').addEventListener('click', function () {
+            var img1 = document.getElementById('answer-img1');
+
+            if (img1.style.display === 'none' || img1.style.display === '') {
+                img1.style.display = 'block';
+                // img3.style.display = 'block'; // Show answer-img3 as well
+                this.textContent = 'Hide Answer';
+            } else {
+                img1.style.display = 'none';
+                // img3.style.display = 'none'; // Hide answer-img3 as well
+                this.textContent = 'Show Answer';
+            }
+        });
+        // document.addEventListener('DOMContentLoaded', function () {
+        //     for (let i = 1; i <= 1; i++) {
+        //         const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+        //         const img = document.getElementById('answer-img' + i);
+
+        //         // Create the container div
+        //         const container = document.createElement('div');
+        //         container.classList.add('image-container');
+        //         img.parentNode.insertBefore(container, img);
+        //         container.appendChild(img);
+
+        //         // Create the full-screen icon
+        //         const icon = document.createElement('span');
+        //         icon.classList.add('fullscreen-icon');
+        //         icon.innerHTML = '⛶';
+        //         icon.style.color = 'white'; 
+        //         icon.style.display = 'none'; // Initially hide the icon
+        //         container.appendChild(icon);
+
+        //         // Event listener to show/hide image and icon
+        //         showAnswerBtn.addEventListener('click', function() {
+        //             if (img.style.display === 'none' || img.style.display === '') {
+        //                 img.style.display = 'block';
+        //                 icon.style.display = 'block'; // Show the icon when the image is displayed
+        //                 this.textContent = 'Hide Code';
+        //             } else {
+        //                 img.style.display = 'none';
+        //                 icon.style.display = 'none'; // Hide the icon when the image is hidden
+        //                 this.textContent = 'Show Code';
+        //             }
+        //         });
+
+        //         // Add full-screen functionality
+        //         icon.addEventListener('click', function () {
+        //             openFullscreen(img.src);
+        //         });
+
+        //         img.style.display = 'none'; // Initially hide the image
+        //     }
+        // });
+
+
+        // function openFullscreen(imageSrc) {
+        //     let fullScreenWindow = window.open("");
+        //     fullScreenWindow.document.write(`<img src="${imageSrc}" style="width: 100%; height: auro;">`);
+        //     fullScreenWindow.document.body.style.margin = "0";
+        //     fullScreenWindow.document.body.style.overflow = "hidden";
+        // }
+        function openFullscreen(imageSrc) {
+            let fullScreenWindow = window.open("");
+            fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+            fullScreenWindow.document.body.style.margin = "0";
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>
